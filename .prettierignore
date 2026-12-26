@@ -1,0 +1,12 @@
+.next
+.local
+.qa
+node_modules
+pnpm-lock.yaml
+migrations
+public
+playwright-report
+test-results
+next-env.d.ts
+coverage
+AGENTS.md

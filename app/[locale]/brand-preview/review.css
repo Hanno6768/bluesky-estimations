@@ -1,0 +1,105 @@
+.review {
+  max-inline-size: 74rem;
+  padding-block: clamp(1.75rem, 3vw, 3rem);
+}
+.review-intro {
+  margin-block-end: 1.65rem;
+}
+.review-intro p,
+.review-key p {
+  margin-block-start: 0.65rem;
+  color: var(--muted);
+  max-inline-size: 41rem;
+}
+.review-art {
+  border-block: 1px solid var(--line);
+}
+.review-option {
+  display: grid;
+  grid-template-columns: minmax(12.8rem, 1fr) repeat(2, minmax(0, 2.12fr));
+}
+.review-option + .review-option {
+  border-block-start: 1px solid var(--line);
+}
+.review-key {
+  align-self: center;
+  padding-block: 1.1rem;
+  padding-inline-end: 1rem;
+}
+.review-key h2 {
+  font-size: clamp(1.04rem, 1.6vw, 1.27rem);
+}
+.review-key p {
+  font-size: 0.89rem;
+  margin-block-start: 0.3rem;
+}
+.review-option a {
+  display: grid;
+  place-items: center;
+  position: relative;
+  padding-block: 2.55rem 2.1rem;
+  padding-inline: 7%;
+  min-block-size: clamp(11.25rem, 15vw, 14rem);
+}
+.review-option a img {
+  inline-size: 100%;
+  max-block-size: clamp(5.5rem, 9vw, 8rem);
+  object-fit: contain;
+  block-size: auto;
+}
+.format-stacked a img {
+  max-inline-size: 16rem;
+  max-block-size: 11.35rem;
+}
+.format-compact a img {
+  max-inline-size: 14rem;
+  max-block-size: 4.45rem;
+}
+.review-option a:hover span {
+  text-decoration: underline;
+}
+.review-option a:focus-visible {
+  z-index: 1;
+}
+.review-light {
+  background: #faf9f4;
+  color: #546a75;
+  box-shadow:
+    inset 1px 0 #d3dee0,
+    inset -1px 0 #d3dee0;
+}
+.review-dark {
+  background: #0d212b;
+  color: #aec5ce;
+  box-shadow:
+    inset 1px 0 #35515e,
+    inset -1px 0 #35515e;
+}
+.review-option a span {
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 1rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+@media (max-width: 55rem) {
+  .review-option {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block-end: 1.5rem;
+  }
+  .review-key {
+    grid-column: 1/-1;
+  }
+  .review-option a {
+    min-block-size: 9rem;
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+}
+@media (max-width: 36rem) {
+  .review-option {
+    grid-template-columns: 1fr;
+  }
+  .review-intro {
+    margin-block-end: 0.8rem;
+  }
+}

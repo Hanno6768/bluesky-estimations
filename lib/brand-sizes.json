@@ -1,0 +1,5 @@
+{
+  "full": { "mark": 240, "gap": 10, "en": 366, "ar": 240, "height": 184 },
+  "compact": { "mark": 204, "gap": 8, "en": 366, "ar": 231, "height": 156 },
+  "stacked": { "width": 448, "height": 318 }
+}
